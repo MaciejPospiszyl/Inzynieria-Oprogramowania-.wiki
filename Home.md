@@ -9,7 +9,7 @@
  w rankingu.  
  Gra - użytkownik jest proszony o wybranie poziomu trudnośći (wstępnie trzy), zależnie od którego zmieni się ilość kart na planszy.  
  Rozgrywka rozpoczyna się od pojawienia się na planszy odwróconych tyłem kart, które można odwracać (maksymalnie 2 w danym momencie).    
- Logika odwracania kart:
+   Logika odwracania kart:
  1) Jeżeli zostanie odsłonięta para, pozostanie ona odsłonięta na planszy i odblokuje się możliwość odsłonięcia kolejnych 2 kart.  
  2) Jeżeli odsłonięte karty nie będą parą zostaną one ponownie odwrócone.  
  Zadaniem gracza jest odkrycie wszystkich par kart w możliwie jak najszybszym czasie oraz jak najmniejszjej ilośći odsłonięć.  
