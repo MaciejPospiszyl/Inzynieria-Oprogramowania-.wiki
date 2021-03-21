@@ -1,3 +1,8 @@
+1.
+1. 
+1. 
+1. 
+1. 
 1. *Skład grupy:* Maciej Pospiszy, Dawid Dubiela, Marcin Bakalarczyk.
 2. *Temat projektu:* Memory card game.
 3. *Rodzaj aplickacji:* webowa.
