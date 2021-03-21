@@ -8,7 +8,7 @@
  Bez logowania - użytkownik będzie mógł zagrać w gre, lecz nie będzie miał podglądu do historii, a jego wyniki nie będą umieszczane 
  w rankingu.  
  Gra - użytkownik jest proszony o wybranie poziomu trudnośći (wstępnie trzy), zależnie od którego zmieni się ilość kart na planszy.  
- Rozgrywka rozpoczyna się od pojawienia się na planszy odwróconych tyłem kart, które można odwracać (maksymalnie 2 w danym momencie).  
+ Rozgrywka rozpoczyna się od pojawienia się na planszy odwróconych tyłem kart, które można odwracać (maksymalnie 2 w danym momencie).    
  Logika odwracania kart:
  1) Jeżeli zostanie odsłonięta para, pozostanie ona odsłonięta na planszy i odblokuje się możliwość odsłonięcia kolejnych 2 kart.  
  2) Jeżeli odsłonięte karty nie będą parą zostaną one ponownie odwrócone.  
