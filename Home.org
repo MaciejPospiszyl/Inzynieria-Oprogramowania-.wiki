@@ -1,8 +1,8 @@
-1. Skład grupy: Maciej Pospiszy, Dawid Dubiela, Marcin Bakalarczyk.
-2. Temat projektu: Memory card game.
-3. Rodzaj aplickacji: webowa.
-4. Języki programowania i użyte technologie: java script, html, node.js, mysql. 
-5. Opis funkcjonalności: Rejestracja/logowanie - możliwość utworzenia konta, na któym będą zapisywane wyniki rozegranych partii dla podglądu użytkownika 
+1. *Skład grupy:* Maciej Pospiszy, Dawid Dubiela, Marcin Bakalarczyk.
+2. *Temat projektu:* Memory card game.
+3. *Rodzaj aplickacji:* webowa.
+4. *Języki programowania i użyte technologie:* java script, html, node.js, mysql. 
+5. *Opis funkcjonalności:* Rejestracja/logowanie - możliwość utworzenia konta, na któym będą zapisywane wyniki rozegranych partii dla podglądu użytkownika 
    oraz nabędzie on możliwość zapisywania swoich wyników w ogólnym rankingu użytkowników pod swoją nazwą.
    Bez logowania - użytkownik będzie mógł zagrać w gre, lecz nie będzie miał podglądu do historii, a jego wyniki nie będą umieszczane 
    w rankingu.
