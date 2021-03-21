@@ -3,7 +3,7 @@
 3. *Rodzaj aplickacji:* webowa.
 4. *Języki programowania i użyte technologie:* java script, html, node.js, mysql. 
 5. *Opis funkcjonalności:* Rejestracja/logowanie - możliwość utworzenia konta, na któym będą zapisywane wyniki rozegranych partii dla podglądu użytkownika 
-   oraz nabędzie on możliwość zapisywania swoich wyników w ogólnym rankingu użytkowników pod swoją nazwą.
+   oraz nabędzie on możliwość zapisywania swoich wyników w ogólnym rankingu użytkowników pod swoją nazwą. \n
    Bez logowania - użytkownik będzie mógł zagrać w gre, lecz nie będzie miał podglądu do historii, a jego wyniki nie będą umieszczane 
    w rankingu.
    Gra - użytkownik jest proszony o wybranie poziomu trudnośći (wstępnie trzy), zależnie od którego zmieni się ilość kart na planszy.
