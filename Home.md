@@ -14,6 +14,7 @@
  b) Jeżeli odsłonięte karty nie będą parą zostaną one ponownie odwrócone.  
  Zadaniem gracza jest odkrycie wszystkich par kart w możliwie jak najszybszym czasie oraz jak najmniejszej ilości odsłonięć.  
  Zarówno ilość odsłonięć jak i czas będą na bieżąco liczone.
+ 
  Tryb wieloosobowy - gracze mogą zagrać rozgrywkę w maksymalnie 4 osoby. Po dołączeniu do stołu i ustaleniu poziomu trudności rozgrywka się rozpoczyna. Gracze wykonują ruchy po kolei a plansza jest ta sama dla wszystkich. W tym trybie czas nie jest liczony, liczą się tylko punkty zdobyte poprzez odkrywanie kart. Jeśli gracz odpowiednio dopasuje karty zdobywa punkt i wykonuje kolejny ruch, jeśli źle dobierze karty ruch wykonuje kolejny gracz.
 
  
